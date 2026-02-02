@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+#gameBox {
+    display: flex;
+    border: 2px dashed red;
+    height: 45vh;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 5rem;
+    height: 3rem;
+}
+
+#gameCont {
+    border: 2px solid green;
+    border-radius: 15px;
+    margin-left: 4rem;
+    width: 30rem;
+    min-height: 20rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#menubox {
+    /* border: 2px dashed purple; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 15rem;
+    height: 10rem;
+}
+
+#playBox {
+    /* border: 2px dashed green; */
+    width: 15rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 15rem;
+    height: 10rem;
+}
+
+.choice {
+    border: 2px solid green;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+
+.choice:hover {
+    background: #00000038;
+}
+
+.selected {
+    background: #b314144f;
+}
+
+.error {
+    animation: error 0.6s ease;
+    border: 2px solid red;
+
+}
+
+
+
+.green{
+    color: green;
+}
+
+.red{
+    color: red;
+}
+
+
+
+
+
+
+
+
+@keyframes error {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    10% {
+        transform: translateX(-6px);
+    }
+
+    20% {
+        transform: translateX(6px);
+    }
+
+    30% {
+        transform: translateX(-6px);
+    }
+
+    40% {
+        transform: translateX(6px);
+    }
+
+    50% {
+        transform: translateX(-4px);
+    }
+
+    60% {
+        transform: translateX(4px);
+    }
+
+    70% {
+        transform: translateX(-2px);
+    }
+
+    80% {
+        transform: translateX(2px);
+    }
+
+    90% {
+        transform: translateX(-1px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
